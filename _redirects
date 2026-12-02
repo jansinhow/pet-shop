@@ -1,0 +1,6 @@
+/painel        /painel.html        200
+/cancelar      /cancelar.html      200
+/privacidade   /privacidade.html   200
+/demo          /demo/index.html    200
+/favicon.ico   /favicon.svg        200
+/:slug         /agendar.html       200
